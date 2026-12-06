@@ -3,7 +3,7 @@
 **Backend Software Engineer | Java · Spring Boot · Microservices · GCP · Distributed Pipelines**
 
 📍 Bengaluru, Karnataka, India · 💼 Senior Software Engineer @ Capgemini  
-🔗 [LinkedIn](https://www.linkedin.com/in/iadityaraj1407/) · 🌐 [Portfolio](https://protfolio-rust-iota.vercel.app/) · ✉️ iadityaraj1412@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/iadityaraj1407/) · 🌐 [Portfolio](https://iadityaraj-protfolio.vercel.app/) · ✉️ iadityaraj1407@gmail.com
 
 ---
 
