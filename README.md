@@ -2,7 +2,7 @@
 
 **Backend Software Engineer | Java · Spring Boot · Microservices · GCP · Distributed Pipelines**
 
-📍 Bengaluru, Karnataka, India · 💼 Senior Software Engineer @ Capgemini  
+📍 Bengaluru, Karnataka, India · 💼 Senior Software Engineer @ Capgemini
 🔗 [LinkedIn](https://www.linkedin.com/in/iadityaraj1407/) · 🌐 [Portfolio](https://iadityaraj-protfolio.vercel.app/) · ✉️ iadityaraj1407@gmail.com
 
 ---
@@ -54,7 +54,7 @@ Backend Software Engineer with **2+ years of experience** designing, optimizing,
 
 ## 📂 Featured Projects
 
-- **[Portfolio & Aditya AI Chatbot](https://github.com/iadityaraj1407/Protfolio)** ([Live Demo](https://protfolio-rust-iota.vercel.app/)) — Full-stack Java (`HttpServer` + Virtual Threads) and glassmorphic HTML/CSS/JS portfolio SPA featuring a built-in NLP knowledge chatbot.
+- **[Portfolio & Aditya AI Chatbot](https://github.com/iadityaraj1407/Protfolio)** ([Live Demo](https://iadityaraj-protfolio.vercel.app/)) — Full-stack Java (`HttpServer` + Virtual Threads) and glassmorphic HTML/CSS/JS portfolio SPA featuring a built-in NLP knowledge chatbot.
 - **[Ram Vivah Bhawan](https://github.com/iadityaraj1407/Ram-Vivah-Bhawan)** ([Live Demo](https://ram-vivah-bhawan-rho.vercel.app/)) — Full-stack wedding & event venue platform with an AI concierge chatbot, built with Next.js 14, TypeScript, Tailwind CSS, and Java 17 / Spring Boot.
 - **[Employment Management System](https://github.com/iadityaraj1407/Employment-Management-System)** — Core Java console-based CRUD application demonstrating OOP design and employee record management.
 - **Employee Management System (Full-Stack)** *(Mar 2023)* — Full-stack employee management application using Node.js, Express.js, and MongoDB with RESTful CRUD APIs.
