@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-Backend Software Engineer with **2+ years of experience** designing, optimizing, and scaling enterprise **Java (Spring Boot)** applications, **RESTful APIs**, and **ETL data pipelines** on **Google Cloud Platform (GCP)** serving **2,000+ users**.
+Backend Software Engineer with **2+ years of experience** designing, optimizing, and scaling enterprise **Java (Spring Boot)** applications, **RESTful APIs**, and **ETL data pipelines** on **Google Cloud Platform (GCP)** 
 
 - ⚡ **60x Pipeline Speedup:** Refactored Apache Airflow (Cloud Composer) DAG architecture and parallelized ETL task execution on GCP, cutting processing latency from **90 minutes to 90 seconds**.
 - 🔐 **Auth Modernization:** Migrated legacy SharePoint file-transfer schedulers to **Microsoft Graph API (OAuth 2.0)** ahead of Microsoft's April 2026 legacy authentication deprecation.
@@ -20,8 +20,8 @@ Backend Software Engineer with **2+ years of experience** designing, optimizing,
 
 ## 💼 Experience
 
-### Senior Software Engineer — Capgemini 
-`Jul 2026 – Present` · Bengaluru, India
+### Software Engineer — Capgemini 
+`Oct 2024 – Present` · Bengaluru, India
 
 ## 🛠️ Tech Stack
 
@@ -46,7 +46,6 @@ Backend Software Engineer with **2+ years of experience** designing, optimizing,
 
 ## 🏆 Certifications & Education
 
-- **Capgemini Certified – Java Full Stack (React)** *(May 2025)*
 - **AWS Certified Cloud Practitioner** *(Issued Mar 2025 · Expires Mar 2028 · ID: `b9e150e2ab9f4ca9a3b76fc74e3399f2`)*
 - **Microsoft Certified: Azure Fundamentals (AZ-900)** *(Issued Sep 2025 · ID: `290E2F2F803913E8`)*
 - **Microsoft Certified: Azure AI Fundamentals (AI-900)** *(Issued Jul 2025 · ID: `F3C6A0DC52BAA4CC`)*
