@@ -20,25 +20,8 @@ Backend Software Engineer with **2+ years of experience** designing, optimizing,
 
 ## 💼 Experience
 
-### Senior Software Engineer — Capgemini *(Client: APTIV / Versigent)*
+### Senior Software Engineer — Capgemini 
 `Jul 2026 – Present` · Bengaluru, India
-- Refactored Apache Airflow (Cloud Composer) DAGs and parallelized ETL pipelines on GCP (BigQuery, Cloud Run, Cloud Storage), reducing latency by **60x** (90 min → 90 sec).
-- Migrated legacy SharePoint schedulers to **Microsoft Graph API (OAuth 2.0)** to harden automated sync jobs.
-- Maintained **7+ enterprise Java Spring Boot & cloud workflow applications** serving **2,000+ users** with **99%+ uptime** and SLA compliance.
-- Resolved **200+ production incidents** via RCA and deployed automated safeguards, cutting recurring failures by **30%**.
-
-### Software Engineer — Capgemini *(Client: APTIV)*
-`Oct 2024 – Jun 2026` · Bengaluru, India
-- Engineered scalable backend services and business workflow integrations using **Java, Spring Boot, RESTful APIs, and SQL** for **2,000+ enterprise users**.
-- Integrated **3+ external REST APIs** to automate data ingestion pipelines and eliminate manual data-entry overhead.
-- Reviewed PRs, enforced OOP standards, and contributed to CI/CD pipelines across a **20+ member engineering team**, earning the **Capgemini 'Champion'** recognition.
-
-### Node.js Developer Intern — Celebal Technology
-`Jun 2023 – Aug 2023` · Remote
-- Built RESTful backend APIs with **Node.js & Express.js** and designed **MongoDB** document schemas and indexes for query efficiency.
-- Applied asynchronous JavaScript (`async/await`) patterns for non-blocking I/O and participated in peer code reviews.
-
----
 
 ## 🛠️ Tech Stack
 
